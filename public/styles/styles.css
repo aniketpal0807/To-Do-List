@@ -1,0 +1,111 @@
+
+header{
+    background: linear-gradient(to right,
+    rgba(119, 2, 202, 0.85),
+    rgba(160, 118, 249,0.65)
+    );
+    font-size: 30px;
+}
+
+body{
+    background: linear-gradient(to right,
+    rgba(119, 2, 202, 0.85),
+    rgba(160, 118, 249,0.65)
+    );
+}
+
+#heading {
+    background-color: whitesmoke;
+    text-align: center;
+}
+
+
+.box {
+    max-width: 500px;
+    margin: 100px auto  50px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 5px 5px 15px -5px rgba(0, 0, 0, 0.3);
+    padding: 20px 10px;
+}
+
+
+.box1 {
+    max-width: 500px;
+    margin: 70px auto;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 5px 5px 15px -5px rgba(0, 0, 0, 0.3);
+    padding: 20px 10px;
+}
+
+div {
+    display: block;
+}
+
+hr{
+    border-width: 5px;
+    color: rgba(160, 118, 249,0.65);
+}
+
+
+
+
+
+input[type="checkbox"]:checked + label {
+    text-decoration: line-through;
+    text-decoration-color:rgba(119, 2, 202, 0.85);
+}
+
+.social-link{
+    margin-top: 0px;
+    background: linear-gradient(to right,
+    rgba(119, 2, 202, 0.85),
+    rgba(160, 118, 249,0.65)
+    );
+    margin-bottom: 0px;
+}
+
+.footer-i {
+    color: white;
+    font-size: 2rem;
+    line-height: 3rem;
+    
+}
+
+.footer-i:hover{
+    color: rgba(119, 2, 202, 0.85);
+
+}
+
+.footer-p{
+  margin-bottom: 0px;
+  margin-top: 10px;
+  margin-left: 15%;  
+  color: white;
+  font-weight: 450;
+  position: sticky;
+}
+
+.footer-b{
+    padding-top: 3rem;
+    padding-bottom: 0px;
+}
+
+.footer-ul{
+    padding-right: 15%;
+    margin-bottom: 0px;
+}
+
+.footer {
+    position:static;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: linear-gradient(to right,
+    rgba(119, 2, 202, 0.85),
+    rgba(160, 118, 249,0.65)
+    );;
+    color: white;
+    text-align: center;
+  }
